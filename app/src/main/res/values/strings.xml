@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">SentinelWatch</string>
+    <string name="tagline_soc">REAL-TIME NIDS TELEMETRY</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_stream">Stream</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_network">Network</string>
+
+    <!-- Simulated Suricata & Zeek Live Stream screen -->
+    <string name="stream_title">Live IDS Stream</string>
+    <string name="stream_simulation_banner">Simulated Mode — Synthetic Suricata EVE-JSON and Zeek logs using RFC 5737 documentation IPs for real-time monitoring demo.</string>
+
+    <!-- Notification channels -->
+    <string name="channel_critical_name">Critical Intrusion Alerts</string>
+    <string name="channel_critical_desc">Immediate high-priority alerts for critical network intrusions and anomalies</string>
+    <string name="channel_info_name">Network Security Events</string>
+    <string name="channel_info_desc">Medium and low severity security transitions, DNS changes, and sensor updates</string>
+
+    <!-- Monitor screen -->
+    <string name="status_monitoring">MONITORING ACTIVE</string>
+    <string name="status_elevated">ELEVATED ACTIVITY</string>
+    <string name="status_critical">THREAT DETECTED</string>
+    <string name="status_paused">MONITORING PAUSED</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_self_test">Self-Test Alert</string>
+    <string name="label_ingress_rx">Ingress Rx</string>
+    <string name="label_egress_tx">Egress Tx</string>
+    <string name="label_packets">Packet Rate</string>
+    <string name="label_throughput_live">Live Throughput</string>
+    <string name="label_active_interface">Active Interface &amp; DNS Guard</string>
+    <string name="label_recent_alerts">Recent Alerts</string>
+    <string name="action_view_all">View All</string>
+    <string name="empty_monitor_title">Perimeter Clear</string>
+    <string name="empty_monitor_body">Real-time traffic analysis is running. No anomalies or intrusions triggered yet.</string>
+
+    <!-- Alerts screen -->
+    <string name="alerts_title">Alert Center</string>
+    <string name="alerts_search_hint">Search signatures, IPs, ports…</string>
+    <string name="action_ack_all">Ack All</string>
+    <string name="action_clear_all">Clear</string>
+    <string name="action_acknowledge">Acknowledge</string>
+    <string name="action_delete">Delete</string>
+    <string name="empty_alerts_title">No Intrusion Alerts</string>
+    <string name="empty_alerts_body">SentinelWatch is watching active traffic and connected IDS feeds. Trigger a self-test alert to verify real-time notifications.</string>
+    <string name="empty_filtered_title">No Matching Alerts</string>
+    <string name="empty_filtered_body">Adjust your severity filter or search query to inspect other events.</string>
+
+    <!-- Rules & Feeds screen -->
+    <string name="rules_title">Engine &amp; Sensors</string>
+    <string name="tab_rules">Detection Rules</string>
+    <string name="tab_feeds">External Feeds</string>
+    <string name="action_add_feed">Add Feed</string>
+    <string name="action_test_feed">Test</string>
+    <string name="action_poll_now">Poll Now</string>
+    <string name="empty_feeds_title">No External Sensors</string>
+    <string name="empty_feeds_body">Connect a Suricata EVE-JSON, Zeek, or custom webhook endpoint to stream remote network intrusion alerts in real time.</string>
+
+    <!-- Network & Settings screen -->
+    <string name="network_title">Network &amp; Settings</string>
+    <string name="label_connections">Active Socket Table</string>
+    <string name="label_notif_settings">Alert Pipeline</string>
+    <string name="permission_grant">Enable Alerts</string>
+    <string name="permission_granted">Notifications Enabled</string>
+    <string name="permission_missing_banner">Enable notification permission to receive instant intrusion alerts.</string>
+    <string name="cd_hero_bg">Cybersecurity network topology background</string>
+    <string name="cd_radar_clear">All-clear radar shield illustration</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+</resources>
