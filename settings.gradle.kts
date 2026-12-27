@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "SentinelWatch"
+rootProject.name = "NIDS"
 
 include(":app")

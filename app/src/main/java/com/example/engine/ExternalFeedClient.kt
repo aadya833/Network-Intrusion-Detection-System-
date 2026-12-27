@@ -100,7 +100,7 @@ class ExternalFeedClient {
         val builder = Request.Builder()
             .url(feed.url.trim())
             .header("Accept", "application/json, application/x-ndjson, text/plain")
-            .header("User-Agent", "SentinelWatch-Android-NIDS/1.0")
+            .header("User-Agent", "NIDS-Android/1.0")
         val headerName = feed.apiKeyHeader.trim()
         val headerVal = feed.apiKeyValue.trim()
         if (headerName.isNotEmpty() && headerVal.isNotEmpty()) {

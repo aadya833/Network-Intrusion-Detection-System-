@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">SentinelWatch</string>
+    <string name="app_name">NIDS</string>
     <string name="tagline_soc">REAL-TIME NIDS TELEMETRY</string>
 
     <!-- Bottom navigation -->
@@ -45,7 +45,7 @@
     <string name="action_acknowledge">Acknowledge</string>
     <string name="action_delete">Delete</string>
     <string name="empty_alerts_title">No Intrusion Alerts</string>
-    <string name="empty_alerts_body">SentinelWatch is watching active traffic and connected IDS feeds. Trigger a self-test alert to verify real-time notifications.</string>
+    <string name="empty_alerts_body">NIDS is watching active traffic and connected IDS feeds. Trigger a self-test alert to verify real-time notifications.</string>
     <string name="empty_filtered_title">No Matching Alerts</string>
     <string name="empty_filtered_body">Adjust your severity filter or search query to inspect other events.</string>
 

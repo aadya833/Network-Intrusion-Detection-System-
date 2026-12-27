@@ -1,5 +1,5 @@
 {
-  "name": "SentinelWatch",
+  "name": "NIDS",
   "description": "Real-time network intrusion detection monitor with live traffic anomaly alerts, configurable IDS rules, and Suricata/Zeek feed integration.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
